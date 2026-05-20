@@ -11,6 +11,13 @@ app.get('/', (req, res) => {
   res.send(hora)
 })
 
+app.get('/prueba', (req, res) => {
+    let hora = {
+        mensaje : "esto es una prueba"
+    }
+  res.send(hora)
+})
+
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`)
 })
